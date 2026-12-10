@@ -33,7 +33,7 @@ These started as MVP demos. Once they were approved, I took them to production, 
 | Project | What it is | Stack | Demo |
 |---|---|---|---|
 | [invoice-wemaad](https://github.com/Dark-Developer93/invoice-wemaad) | Invoice management SaaS: create, manage and track invoices | Next.js, TypeScript | [live](https://invoice-wemaad.vercel.app) |
-| [aissist](https://github.com/Dark-Developer93/aissist) | AI-powered task manager with streaming responses | Next.js, TypeScript | — |
+| [aissist](https://github.com/Dark-Developer93/aissist) | AI-powered task manager with streaming responses | Next.js, TypeScript | [live](https://aissist-sadaqa.vercel.app) |
 | [School-LMS](https://github.com/Dark-Developer93/School-LMS) | School platform: enrolment, admin and parent-teacher communication | Next.js, TypeScript | [live](https://school-lms-public.vercel.app/) |
 | [job-board-app](https://github.com/Dark-Developer93/job-board-app) | Job board with candidate search and employer listings | Next.js, TypeScript | [live](https://job-board-app-lemon.vercel.app) |
 
