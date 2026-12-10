@@ -32,12 +32,14 @@ Open to senior and lead full-stack roles, remote or with relocation.
 |---|---|---|---|
 | [invoice-wemaad](https://github.com/Dark-Developer93/invoice-wemaad) | Invoice management SaaS: create, manage and track invoices | Next.js, TypeScript | [live](https://invoice-wemaad.vercel.app) |
 | [aissist](https://github.com/Dark-Developer93/aissist) | AI-powered task manager with streaming responses | Next.js, TypeScript | — |
-| [School-LMS](https://github.com/Dark-Developer93/School-LMS) | School platform: enrolment, admin and parent-teacher communication | Next.js, TypeScript | — |
+| [School-LMS](https://github.com/Dark-Developer93/School-LMS) | School platform: enrolment, admin and parent-teacher communication | Next.js, TypeScript | [live](https://school-lms-public.vercel.app/) |
 | [job-board-app](https://github.com/Dark-Developer93/job-board-app) | Job board with candidate search and employer listings | Next.js, TypeScript | [live](https://job-board-app-lemon.vercel.app) |
 
 ### Client work
 
-Websites, stores and automation built at WeMaAd: [wemaad.net](https://www.wemaad.net/) · [online store](https://wemaad.com/stores/jscouture/) · [telecom](https://wemaad.com/websites/blt/) · [real estate](https://wemaad.com/websites/lassud/)
+A few case studies from my client work: [Amaken](https://amaken.life/) · [Birth Guardians](https://birthguardians-eg.org/) · [Primo](https://primo.build/) · [Sitr Garments Store](https://sitrstore.com)
+
+Client code is private, so it isn't on GitHub. I'm happy to walk through more of my client work on request.
 
 ### Reach me
 
