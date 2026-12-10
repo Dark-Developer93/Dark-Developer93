@@ -14,7 +14,7 @@ Next.js · React · TypeScript · Ruby on Rails · Node.js · Go
 
 ### About
 
-I build and lead full-stack product teams. Seven years of shipping SaaS, healthcare and nonprofit platforms for Swiss and German companies, mostly remote, most recently as Lead Full-Stack Engineer at High Five in Bern.
+I build and lead full-stack product teams. Seven years of shipping SaaS, AI-powered education, healthcare and nonprofit platforms for Swiss and German companies, mostly remote, most recently as Lead Full-Stack Engineer at High Five in Bern.
 
 Day to day I work in **Next.js, React and TypeScript** on the front end, with **Ruby on Rails, Node.js or Go** behind it, on **PostgreSQL and Azure SQL**. I co-own roadmap and release planning with C-level stakeholders, and lead distributed teams through code review, mentoring and sprint planning.
 
