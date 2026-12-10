@@ -28,6 +28,8 @@ Open to senior and lead full-stack roles, remote or with relocation.
 
 ### Selected work
 
+These started as MVP demos. Once they were approved, I took them to production, and that code is in private repos.
+
 | Project | What it is | Stack | Demo |
 |---|---|---|---|
 | [invoice-wemaad](https://github.com/Dark-Developer93/invoice-wemaad) | Invoice management SaaS: create, manage and track invoices | Next.js, TypeScript | [live](https://invoice-wemaad.vercel.app) |
