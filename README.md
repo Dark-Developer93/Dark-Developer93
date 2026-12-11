@@ -6,7 +6,6 @@
 Next.js · React · TypeScript · Ruby on Rails · Node.js · Go
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abdullahsadaqa)
-[![WeMaAd](https://img.shields.io/badge/WeMaAd-wemaad.net-0f766e?style=for-the-badge)](https://www.wemaad.net/)
 
 </div>
 
@@ -19,8 +18,6 @@ I build and lead full-stack product teams. Seven years of shipping SaaS, AI-powe
 Day to day I work in **Next.js, React and TypeScript** on the front end, with **Ruby on Rails, Node.js or Go** behind it, on **PostgreSQL and Azure SQL**. I co-own roadmap and release planning with C-level stakeholders, and lead distributed teams through code review, mentoring and sprint planning.
 
 The work I care most about is **LLM features that hold up in production**: token streaming over WebSockets, observability with Langfuse, speech in and out with Whisper and ElevenLabs, model deployment on Hugging Face. I build with AI-assisted workflows rather than around them.
-
-I also run **WeMaAd**, a studio building websites, stores and automation for clients worldwide.
 
 Open to senior and lead full-stack roles, remote or with relocation.
 
